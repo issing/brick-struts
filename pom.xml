@@ -23,7 +23,7 @@
   <properties>
     <servlet.version>2.5</servlet.version>
 
-    <struts.version>2.3.16.3</struts.version>
+    <struts.version>6.11.0</struts.version>
   </properties>
 
   <dependencies>
